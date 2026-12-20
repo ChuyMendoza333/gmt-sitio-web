@@ -58,7 +58,9 @@ jobs:
         run: |
           set -euo pipefail
           git fetch origin main
-          git merge-base --is-ancestor origin/main HEAD
+          while IFS= read -r commit; do
+            test "$commit" = "41898282+github-actions[bot]@users.noreply.github.com|Publicar GMT con Astro y Tailwind"
+          done < <(git log --format='%ae|%s' HEAD..origin/main)
           git worktree add --detach "$RUNNER_TEMP/gmt-production" origin/main
           for file in astro-site/dist/*; do
             if test "$(basename "$file")" != media; then cp -R "$file" "$RUNNER_TEMP/gmt-production/"; fi
