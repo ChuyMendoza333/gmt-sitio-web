@@ -97,3 +97,11 @@ footer { border-top: 1px solid var(--line); background: #080f18; }
   .spot { padding-block: 40px; }
   .foot { flex-wrap: wrap; gap: 12px; }
 }
+.case-gallery { padding-bottom: 65px; }
+.case-gallery h2 { margin-bottom: 22px; }
+.case-gallery > div { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+.case-gallery figure { overflow: hidden; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
+.case-gallery a { display: block; }
+.case-gallery img { width: 100%; height: clamp(250px, 47vw, 520px); object-fit: contain; background: #070e17; }
+.case-gallery figcaption { padding: 14px 18px; color: var(--muted); }
+@media (max-width: 670px) { .case-gallery > div { grid-template-columns: 1fr; } }
