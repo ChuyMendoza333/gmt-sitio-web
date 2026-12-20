@@ -1,0 +1,70 @@
+name: Compilar sitio GMT con Astro
+on:
+  push:
+    branches: [astro-gmt]
+    paths: ['GMT-Astro-Source.zip', 'astro-site/**']
+permissions:
+  contents: write
+concurrency:
+  group: gmt-astro-production
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Preparar código y medios
+        run: |
+          if test -f GMT-Astro-Source.zip; then
+            mkdir -p astro-site/public
+            unzip -o GMT-Astro-Source.zip -d astro-site
+            for file in favicon.svg styles.css galeria.js _headers robots.txt sitemap.xml; do
+              if test -f "astro-site/$file"; then mv "astro-site/$file" astro-site/public/; fi
+            done
+          fi
+          cp -R media astro-site/public/
+      - name: Compilar Astro y Tailwind
+        working-directory: astro-site
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+      - name: Verificar rutas y recursos
+        run: |
+          set -euo pipefail
+          for page in index servicios proyectos contacto tablero-inteligente arranque-directo maquina-labiales escuadradora-cnc cubierta-dos-aguas rectificadora-cilindrica router-cnc 404; do
+            test -s "astro-site/dist/$page.html"
+          done
+          grep -q 'class="project-mast"' astro-site/dist/arranque-directo.html
+          grep -q 'data-photo=' astro-site/dist/arranque-directo.html
+          grep -q '525959311678' astro-site/dist/contacto.html
+          test -s astro-site/dist/media/arranque-directo/directo.mp4
+          test -s astro-site/dist/_headers
+          compgen -G 'astro-site/dist/_astro/*.css' > /dev/null
+      - name: Registrar el código fuente de Astro
+        run: |
+          if test -f GMT-Astro-Source.zip; then
+            git rm GMT-Astro-Source.zip
+            git add astro-site/src astro-site/package.json astro-site/package-lock.json astro-site/astro.config.mjs
+            for file in favicon.svg styles.css galeria.js _headers robots.txt sitemap.xml; do git add "astro-site/public/$file"; done
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Guardar fuentes Astro y Tailwind de GMT'
+            git push origin HEAD:astro-gmt
+          fi
+      - name: Publicar la compilación verificada
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          git merge-base --is-ancestor origin/main HEAD
+          git worktree add --detach "$RUNNER_TEMP/gmt-production" origin/main
+          for file in astro-site/dist/*; do
+            if test "$(basename "$file")" != media; then cp -R "$file" "$RUNNER_TEMP/gmt-production/"; fi
+          done
+          cd "$RUNNER_TEMP/gmt-production"
+          git add -A
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Publicar GMT con Astro y Tailwind'
+          git push origin HEAD:main
