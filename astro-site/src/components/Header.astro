@@ -1,0 +1,4 @@
+---
+const { active } = Astro.props;
+---
+<header class="site-header"><div class="shell mast"><a class="mark" href="/" aria-label="GMT, inicio"><img src="/media/marca/marca-gmt.jpg" alt="" width="44" height="44"><span><strong>GMT</strong><small>General de Maquinaria Tecnoindustrial</small></span></a><nav aria-label="Navegación principal"><a href="/" aria-current={active === '/' ? 'page' : undefined}>Inicio</a><a href="/servicios" aria-current={active === '/servicios' ? 'page' : undefined}>Servicios</a><a href="/proyectos" aria-current={active === '/proyectos' ? 'page' : undefined}>Proyectos</a><a href="/contacto" aria-current={active === '/contacto' ? 'page' : undefined}>Contacto</a></nav><a class="header-cta" href="https://wa.me/525959311678?text=Hola%2C%20vi%20el%20sitio%20de%20GMT%20y%20quiero%20platicarles%20de%20mi%20proyecto.">Cotizar <span aria-hidden="true">↗</span></a></div></header>

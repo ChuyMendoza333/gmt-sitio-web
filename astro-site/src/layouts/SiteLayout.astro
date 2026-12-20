@@ -1,0 +1,46 @@
+---
+import Header from '../components/Header.astro';
+import '../styles/framework.css';
+import Footer from '../components/Footer.astro';
+
+interface Props {
+  title: string;
+  description: string;
+  route: string;
+  active?: string;
+  gallery?: boolean;
+}
+
+const { title, description, route, active = route, gallery = false } = Astro.props;
+const canonical = new URL(route, Astro.site).href;
+---
+<!doctype html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{title}</title>
+<meta name="description" content={description}>
+<meta name="theme-color" content="#0b1420">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+<link rel="canonical" href={canonical}>
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="GMT">
+<meta property="og:url" content={canonical}>
+<meta property="og:title" content={title}>
+<meta property="og:description" content={description}>
+<meta property="og:image" content="https://gmt-sitio-web.pages.dev/media/marca/gmt-compartir.jpg">
+<meta property="og:image:alt" content="Router CNC de tres ejes diseñado por GMT">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#contenido">Ir al contenido</a>
+<Header active={active} />
+<main id="contenido"><slot /></main>
+<Footer />
+{gallery && <script is:inline src="/galeria.js" defer></script>}
+</body>
+</html>
+

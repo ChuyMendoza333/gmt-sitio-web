@@ -1,0 +1,61 @@
+export const projects = [
+  {
+    slug: 'tablero-inteligente', name: 'Tablero inteligente', category: 'Control industrial',
+    intro: 'Una app web para consultar desde el celular el estado del motor de la máquina.',
+    cover: '/media/tablero-inteligente/inteligente.png',
+    specs: [['Aplicación', 'Supervisión de motores'], ['Interfaz', 'App web'], ['Integración', 'Según la máquina']],
+    video: '/media/tablero-inteligente/inteligente.mp4',
+    evidence: 'La demostración muestra los estados de marcha y espera. La configuración y el autodiagnóstico se definen según el equipo.',
+    photos: [
+      ['/media/tablero-inteligente/inteligente-frente.jpg', 'Mandos y señalización del gabinete'],
+      ['/media/tablero-inteligente/inteligente-gabinete.jpg', 'Integración de los componentes dentro del gabinete'],
+    ],
+  },
+  {
+    slug: 'arranque-directo', name: 'Tablero de arranque directo', category: 'Control industrial',
+    intro: 'Mandos de marcha y paro y protección contra sobrecarga para el motor de tu máquina.',
+    cover: '/media/arranque-directo/directo.jpg',
+    specs: [['Método', 'Arranque directo'], ['Mando', 'Marcha y paro'], ['Validación', 'Prueba en banco']],
+    video: '/media/arranque-directo/directo.mp4',
+    evidence: 'La prueba muestra el tablero conectado al motor. La protección se selecciona con la corriente nominal de la placa.',
+    photos: [
+      ['/media/arranque-directo/directo-motor.jpg', 'Prueba en banco con el motor conectado'],
+      ['/media/arranque-directo/directo-interior.jpg', 'Componentes de mando y potencia'],
+    ],
+  },
+  {
+    slug: 'maquina-labiales', name: 'Máquina de labiales', category: 'Maquinaria a medida',
+    intro: 'Integración de la mesa de trabajo, los cabezales y el sistema de control.',
+    cover: '/media/maquina-labiales/labiales.jpg',
+    specs: [['Aplicación', 'Fabricación de labiales'], ['Alcance', 'Mecánica y control'], ['Evidencia', 'Equipo montado']],
+    evidence: 'La fotografía muestra la disposición de los cabezales y los mandos en la mesa de trabajo.',
+  },
+  {
+    slug: 'escuadradora-cnc', name: 'Escuadradora CNC', category: 'Automatización y retrofit',
+    intro: 'Modernización del gabinete y del control eléctrico de la máquina.',
+    cover: '/media/escuadradora-cnc/escuadradora.png',
+    specs: [['Aplicación', 'Escuadradora CNC'], ['Alcance', 'Modernización eléctrica'], ['Evidencia', 'Gabinete de control']],
+    evidence: 'La imagen muestra el interior del gabinete y la distribución de los componentes eléctricos.',
+  },
+  {
+    slug: 'cubierta-dos-aguas', name: 'Cubierta a dos aguas', category: 'Cálculo estructural',
+    intro: 'Modelo tridimensional y análisis de una cubierta metálica bajo las cargas del proyecto.',
+    cover: '/media/cubierta-dos-aguas/tejado.png',
+    specs: [['Estructura', 'Cubierta metálica'], ['Geometría', 'Dos aguas'], ['Alcance', 'Modelado y análisis']],
+    evidence: 'El modelo muestra la estructura, las cargas aplicadas y los puntos de apoyo.',
+  },
+  {
+    slug: 'rectificadora-cilindrica', name: 'Rectificadora cilíndrica', category: 'Diseño mecánico',
+    intro: 'Diseño mecánico de una rectificadora industrial y su unidad hidráulica.',
+    cover: '/media/rectificadora-cilindrica/rectificadora.png',
+    specs: [['Equipo', 'Rectificadora industrial'], ['Alcance', 'Diseño mecánico'], ['Evidencia', 'Modelo 3D']],
+    evidence: 'El modelo representa el conjunto de la máquina y la integración de los mecanismos.',
+  },
+  {
+    slug: 'router-cnc', name: 'Router CNC de tres ejes', category: 'Mecatrónica',
+    intro: 'Diseño de la máquina e integración de la electrónica y la interfaz de control.',
+    cover: '/media/router-cnc/router-960.jpg',
+    specs: [['Configuración', 'Tres ejes'], ['Alcance', 'Mecánica, electrónica y control'], ['Evidencia', 'Render del diseño']],
+    evidence: 'El render muestra el bastidor, el puente, el cabezal y la mesa de trabajo.',
+  },
+];

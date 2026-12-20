@@ -1,0 +1,16 @@
+@import "tailwindcss" prefix(tw);
+@theme {
+  --color-gmt-steel: #a8d6f7;
+  --color-gmt-night: #0b1420;
+  --color-gmt-panel: #111f2e;
+  --color-gmt-border: #2a4055;
+  --color-gmt-muted: #b2c3d4;
+}
+.project-mast {
+  background: radial-gradient(ellipse at 72% 0%, #172d43 0%, transparent 62%);
+}
+.project-photo { aspect-ratio: 4 / 3; object-fit: contain; }
+.project-spec dd { margin-top: .25rem; }
+.project-spec dt { margin-top: 0; }
+.project-evidence { scroll-margin-top: 24px; }
+.viewer-bar { background: transparent; border: 0; }

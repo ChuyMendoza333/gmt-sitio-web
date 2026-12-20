@@ -1,0 +1,27 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { projects } from '../data/projects.js';
+---
+<SiteLayout title="Proyectos de ingeniería | GMT" description="Portafolio de maquinaria, automatización y análisis estructural de GMT." route="/proyectos">
+  <section class="shell page-intro">
+    <p class="eyebrow">Portafolio de ingeniería</p>
+    <h1>Proyectos GMT</h1>
+    <p class="lead">Conoce el alcance, la integración y la evidencia técnica de cada proyecto.</p>
+  </section>
+  <section class="shell tw:grid tw:gap-5 tw:pb-16 tw:sm:grid-cols-2 tw:lg:grid-cols-3" aria-label="Proyectos">
+    {projects.map((project) => (
+      <article class="tw:flex tw:flex-col tw:overflow-hidden tw:rounded-lg tw:border tw:border-gmt-border tw:bg-gmt-panel" id={project.slug === 'router-cnc' ? 'router' : undefined}>
+        <a href={'/' + project.slug} aria-label={'Ver ' + project.name} class="tw:block tw:bg-gmt-night">
+          <img src={project.cover} class="project-photo tw:w-full" alt={project.name} loading="lazy" decoding="async">
+        </a>
+        <div class="tw:flex tw:flex-1 tw:flex-col tw:p-5">
+          <p class="eyebrow">{project.category}</p>
+          <h2 class="tw:text-2xl">{project.name}</h2>
+          <p class="tw:my-3 tw:text-gmt-muted">{project.intro}</p>
+          <a class="text-link tw:mt-auto" href={'/' + project.slug}>Ver proyecto ↗</a>
+        </div>
+      </article>
+    ))}
+  </section>
+</SiteLayout>
+
