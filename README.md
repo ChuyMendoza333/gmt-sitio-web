@@ -4,7 +4,7 @@ Monorepositorio de GMT Web, sitio público, y GMT Studio, aplicación administra
 
 ## Estado de la rama
 
-La plantilla V0.6-B está en revisión. La instalación reproducible está pendiente: `npm ci` detectó que `package-lock.json` no coincide con los manifiestos y hay un conflicto entre `esbuild` y Vite. No usar esta rama para desplegar hasta corregir y verificar las dependencias.
+La plantilla V0.6-B está en revisión. La instalación con `npm ci`, las pruebas y ambas compilaciones se verificaron en GitHub Actions con Node.js 24. La fase 0.6 aún está pendiente de completar y revisar antes de desplegar.
 
 ## Desarrollo
 
