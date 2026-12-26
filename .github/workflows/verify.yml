@@ -25,6 +25,8 @@ jobs:
         run: npm run validate:content
       - name: Compilar web
         run: npm run build:web
+      - name: Revisar aislamiento de Web
+        run: node scripts/check-web-isolation.mjs
       - name: Compilar Studio
         run: npm run build:studio
       - name: Guardar archivos generados
