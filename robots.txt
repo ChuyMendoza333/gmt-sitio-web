@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://gmt-sitio-web.pages.dev/sitemap.xml

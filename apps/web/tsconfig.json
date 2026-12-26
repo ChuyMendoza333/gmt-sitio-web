@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "jsx": "react-jsx",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "allowJs": true,
+    "allowImportingTsExtensions": true,
+    "types": ["node", "vite/client"],
+    "paths": {
+      "@gmt/core": ["../../packages/core/src/index.ts"],
+      "@gmt/core/browser": ["../../packages/core/src/browser/index.ts"],
+      "@gmt/content": ["../../packages/content/src/index.ts"],
+      "@gmt/ui": ["../../packages/ui/src/index.ts"],
+      "@gmt/ui/theme.css": ["../../packages/ui/src/styles/theme.css"]
+    }
+  },
+  "include": ["src/**/*.ts", "src/**/*.tsx", "vite.config.ts"]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "@gmt/ui",
+  "version": "0.5.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "tsc --noEmit"
+  },
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./theme.css": "./src/styles/theme.css"
+  },
+  "dependencies": {
+    "@gmt/content": "*",
+    "@gmt/core": "*"
+  },
+  "peerDependencies": {
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router-dom": "^7.18.8"
+  }
+}

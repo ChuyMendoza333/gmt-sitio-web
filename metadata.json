@@ -1,0 +1,6 @@
+{
+  "name": "General de Maquinaria Tecnoindustrial",
+  "description": "Sitio web corporativo de ingeniería aplicada, automatización industrial, maquinaria a la medida, catálogo, galería, cotizador interactivo y panel de administración para General de Maquinaria Tecnoindustrial, S.A. de C.V.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

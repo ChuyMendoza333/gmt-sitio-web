@@ -1,0 +1,14 @@
+{
+  "defaultBaseUrl": "https://gmt-sitio-web.pages.dev",
+  "defaultSocialImagePath": "/assets/aistudio/ChatGPT_Image_Dec_2__2025__11_43_18_PM_a268bf32.png",
+  "publicStaticRoutes": [
+    { "path": "/", "changefreq": "weekly", "priority": "1.0" },
+    { "path": "/servicios", "changefreq": "monthly", "priority": "0.9" },
+    { "path": "/proyectos", "changefreq": "weekly", "priority": "0.9" },
+    { "path": "/catalogo", "changefreq": "weekly", "priority": "0.8" },
+    { "path": "/galeria", "changefreq": "monthly", "priority": "0.7" },
+    { "path": "/cotizador", "changefreq": "monthly", "priority": "0.8" },
+    { "path": "/nosotros", "changefreq": "monthly", "priority": "0.7" },
+    { "path": "/contacto", "changefreq": "monthly", "priority": "0.7" }
+  ]
+}

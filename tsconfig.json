@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "experimentalDecorators": true,
+    "useDefineForClassFields": false,
+    "module": "ESNext",
+    "types": ["vite/client", "node"],
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "skipLibCheck": true,
+    "moduleResolution": "bundler",
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "allowJs": true,
+    "jsx": "react-jsx",
+    "resolveJsonModule": true,
+    "paths": {
+      "@gmt/core": ["./packages/core/src/index.ts"],
+      "@gmt/core/browser": ["./packages/core/src/browser/index.ts"],
+      "@gmt/core/studio": ["./packages/core/src/studio/index.ts"],
+      "@gmt/core/studio-browser": ["./packages/core/src/browser/studioStorageAdapter.ts"],
+      "@gmt/content": ["./packages/content/src/index.ts"],
+      "@gmt/ui": ["./packages/ui/src/index.ts"],
+      "@gmt/ui/theme.css": ["./packages/ui/src/styles/theme.css"]
+    },
+    "allowImportingTsExtensions": true,
+    "noEmit": true
+  },
+  "include": ["tests/**/*.ts"],
+  "exclude": ["dist", "apps/studio/dist", "apps/web/dist", "node_modules"]
+}
