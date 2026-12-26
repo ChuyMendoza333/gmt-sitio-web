@@ -509,6 +509,9 @@
           "visible": true,
           "coverImageUrl": "/media/projects/tablero-inteligente/inteligente.png"
         }
+      ],
+      "relatedCatalogIds": [
+        "prod-gmt-tablero-inteligente"
       ]
     },
     {
@@ -574,6 +577,9 @@
           "visible": true,
           "coverImageUrl": "/media/projects/arranque-directo/directo.jpg"
         }
+      ],
+      "relatedCatalogIds": [
+        "prod-gmt-arranque-directo"
       ]
     },
     {
@@ -928,6 +934,792 @@
   "catalogFamilies": [],
   "catalog": [
     {
+      "publicationStatus": "published",
+      "commercialStatus": "on_request",
+      "currency": "MXN",
+      "basePriceMXN": null,
+      "taxInclusion": "unspecified",
+      "availabilityLabel": "Bajo pedido",
+      "deliveryTime": "Por confirmar al cotizar",
+      "leadTimeWeeks": 0,
+      "unit": "pza",
+      "minOrderQty": 1,
+      "available": true,
+      "featured": true,
+      "id": "prod-gmt-arranque-directo",
+      "slug": "tablero-arranque-directo-1-3-hp",
+      "sku": "GMT-AD-13",
+      "name": "Tablero de arranque directo 1–3 HP",
+      "technicalName": "Arrancador a tensión plena · 220 V",
+      "category": "Arrancadores de motores",
+      "categoryId": "cat-prod-arrancadores",
+      "modality": "variant",
+      "displayOrder": 1,
+      "description": "Control local de marcha y paro para motores de 1 a 3 HP, con protección contra sobrecarga. Disponible en versiones Básico y Pro.",
+      "technicalDescription": "Integra contactor, relé de sobrecarga y mandos de operación. La versión Pro agrega monitoreo de tensión y corriente en tiempo real. Se confirma la alimentación, los datos de placa y las condiciones de la máquina antes de seleccionar la configuración.",
+      "specs": [
+        "Potencia nominal: 1–3 HP",
+        "Tensión de referencia: 220 V",
+        "Arranque directo con contactor y relé de sobrecarga"
+      ],
+      "applications": [
+        "Motores de maquinaria de producción",
+        "Bombas y otros equipos compatibles con arranque directo"
+      ],
+      "features": [
+        "Mandos de marcha y paro",
+        "Señalización de operación",
+        "Monitoreo de tensión y corriente en versión Pro"
+      ],
+      "installationRequirements": [
+        "Fotografía legible de la placa del motor",
+        "Tipo de alimentación y tensión disponible",
+        "Descripción de la aplicación y condiciones de instalación"
+      ],
+      "warnings": [
+        "La protección debe seleccionarse conforme a corriente de placa y aplicación; el tablero no sustituye las protecciones de la instalación.",
+        "La compatibilidad y los requisitos de seguridad deben verificarse antes de fabricar o instalar."
+      ],
+      "commercialTerms": "Precio y plazo sujetos a confirmación técnica y comercial.",
+      "variantAttributes": [
+        {
+          "id": "version",
+          "name": "Versión",
+          "values": [
+            "Básico",
+            "Pro"
+          ],
+          "order": 1
+        }
+      ],
+      "variants": [
+        {
+          "id": "var-gmt-ad-basico",
+          "sku": "GMT-AD-13-B",
+          "name": "Básico",
+          "attributes": {
+            "version": "Básico"
+          },
+          "priceMXN": null,
+          "available": true,
+          "commercialStatus": "on_request",
+          "order": 1,
+          "specGroups": [
+            {
+              "id": "sg-ad-basic",
+              "name": "Equipamiento Básico",
+              "order": 1,
+              "parameters": [
+                {
+                  "id": "ad-basic-control",
+                  "name": "Mando",
+                  "value": "Marcha y paro",
+                  "order": 1
+                },
+                {
+                  "id": "ad-basic-prot",
+                  "name": "Protección",
+                  "value": "Relé de sobrecarga, según placa",
+                  "order": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "var-gmt-ad-pro",
+          "sku": "GMT-AD-13-P",
+          "name": "Pro con monitor eléctrico",
+          "attributes": {
+            "version": "Pro"
+          },
+          "priceMXN": null,
+          "available": true,
+          "commercialStatus": "on_request",
+          "order": 2,
+          "specGroups": [
+            {
+              "id": "sg-ad-pro",
+              "name": "Equipamiento Pro",
+              "order": 1,
+              "parameters": [
+                {
+                  "id": "ad-pro-control",
+                  "name": "Mando",
+                  "value": "Marcha y paro",
+                  "order": 1
+                },
+                {
+                  "id": "ad-pro-prot",
+                  "name": "Protección",
+                  "value": "Relé de sobrecarga, según placa",
+                  "order": 2
+                },
+                {
+                  "id": "ad-pro-monitor",
+                  "name": "Monitoreo",
+                  "value": "Tensión y corriente",
+                  "order": 3
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "imageUrl": "/media/products/tablero-arranque-directo-1-3-hp/directo.jpg",
+      "media": [
+        {
+          "id": "media-ad-interior",
+          "type": "photo",
+          "path": "/media/products/tablero-arranque-directo-1-3-hp/directo-interior.jpg",
+          "title": "Componentes de mando y potencia",
+          "alt": "Componentes de mando y potencia",
+          "category": "Ensamble",
+          "order": 1,
+          "visible": true
+        },
+        {
+          "id": "media-ad-motor",
+          "type": "photo",
+          "path": "/media/products/tablero-arranque-directo-1-3-hp/directo-motor.jpg",
+          "title": "Prueba del tablero conectado a un motor",
+          "alt": "Prueba del tablero conectado a un motor",
+          "category": "Pruebas",
+          "order": 2,
+          "visible": true
+        }
+      ],
+      "relatedProjectIds": [
+        "prj-gmt-arranque-directo"
+      ],
+      "relatedServiceIds": [
+        "srv-automatizacion"
+      ]
+    },
+    {
+      "publicationStatus": "published",
+      "commercialStatus": "on_request",
+      "currency": "MXN",
+      "basePriceMXN": null,
+      "taxInclusion": "unspecified",
+      "availabilityLabel": "Bajo pedido",
+      "deliveryTime": "Por confirmar al cotizar",
+      "leadTimeWeeks": 0,
+      "unit": "pza",
+      "minOrderQty": 1,
+      "available": true,
+      "featured": true,
+      "id": "prod-gmt-tablero-inteligente",
+      "slug": "tablero-inteligente-control-motores",
+      "sku": "GMT-TI-MOTOR",
+      "name": "Tablero inteligente para control de motores",
+      "technicalName": "Control electrónico, variador y supervisión web",
+      "category": "Sistemas de control inteligente",
+      "categoryId": "cat-prod-control-inteligente",
+      "modality": "configurable",
+      "displayOrder": 2,
+      "description": "Tablero configurable con arrancador electrónico y control programable, diseñado para supervisar y operar el motor de acuerdo con la aplicación.",
+      "technicalDescription": "Solución a medida basada en requisitos de motor, alimentación, método de arranque, gabinete y seguridad. El equipo de referencia de GMT integra variador de frecuencia, control programable, mandos locales y una aplicación web de supervisión desde el celular. El alcance definitivo se establece mediante revisión de ingeniería.",
+      "specs": [
+        "Configuración según placa y carga del motor",
+        "Variador de frecuencia en el equipo de referencia",
+        "Supervisión desde aplicación web local"
+      ],
+      "features": [
+        "Mandos y pilotos de estado",
+        "Rampas de arranque y paro en configuraciones con variador",
+        "Consulta de estado y variables del motor según integración"
+      ],
+      "applications": [
+        "Maquinaria de producción",
+        "Motores industriales con requerimientos de arranque controlado",
+        "Modernización de sistemas de control"
+      ],
+      "installationRequirements": [
+        "Datos de placa, carga y ciclo de trabajo",
+        "Tensión y fases disponibles",
+        "Condiciones ambientales y requisitos de seguridad"
+      ],
+      "warnings": [
+        "La configuración no constituye dimensionamiento eléctrico ni certificación de compatibilidad. Se requiere revisión de ingeniería antes de fabricar.",
+        "La supervisión remota fuera de la red local no está incluida de forma automática."
+      ],
+      "commercialTerms": "Cotización individual según potencia, método de arranque y alcance de control.",
+      "configuration": {
+        "templateId": "tpl-motor-control-panel",
+        "version": 1,
+        "alwaysRequiresEngineeringReview": true,
+        "disclaimer": "Este configurador recopila requisitos preliminares de aplicación. No calcula protecciones, calibres de conductores, contactores, variadores ni elementos de seguridad. Todo tablero requiere validación de ingeniería eléctrica y revisión de normativa aplicable antes de su fabricación y cotización definitiva.",
+        "parameters": [
+          {
+            "id": "motor_power",
+            "name": "Potencia nominal del motor",
+            "description": "Valor indicado en la placa de datos del motor.",
+            "type": "quantity_unit",
+            "unit": "HP",
+            "unitOptions": [
+              "HP",
+              "kW"
+            ],
+            "required": true,
+            "group": "Motor",
+            "order": 1,
+            "constraints": {
+              "min": 0.01
+            }
+          },
+          {
+            "id": "motor_voltage",
+            "name": "Tensión nominal del motor",
+            "description": "Tensión de operación según placa del motor (ej. 220, 440, 480 VCA).",
+            "type": "quantity_unit",
+            "unit": "VCA",
+            "unitOptions": [
+              "VCA",
+              "VCD"
+            ],
+            "required": true,
+            "group": "Motor",
+            "order": 2
+          },
+          {
+            "id": "motor_fla",
+            "name": "Corriente nominal de placa (FLA)",
+            "description": "Dato directo de placa; no se estima automáticamente.",
+            "type": "quantity_unit",
+            "unit": "A",
+            "unitOptions": [
+              "A"
+            ],
+            "required": false,
+            "group": "Motor",
+            "order": 3
+          },
+          {
+            "id": "motor_frequency",
+            "name": "Frecuencia nominal del motor",
+            "type": "single_select",
+            "options": [
+              {
+                "id": "mfreq-60",
+                "value": "60 Hz",
+                "label": "60 Hz"
+              },
+              {
+                "id": "mfreq-50",
+                "value": "50 Hz",
+                "label": "50 Hz"
+              },
+              {
+                "id": "mfreq-otro",
+                "value": "Otra",
+                "label": "Otra (especificar en requerimientos)"
+              }
+            ],
+            "required": false,
+            "group": "Motor",
+            "order": 4
+          },
+          {
+            "id": "motor_phases",
+            "name": "Número de fases del motor",
+            "type": "single_select",
+            "options": [
+              {
+                "id": "mph-1",
+                "value": "1 fase",
+                "label": "Monofásico (1 fase)"
+              },
+              {
+                "id": "mph-3",
+                "value": "3 fases",
+                "label": "Trifásico (3 fases)"
+              },
+              {
+                "id": "mph-dc",
+                "value": "CD",
+                "label": "Corriente directa"
+              }
+            ],
+            "required": true,
+            "group": "Motor",
+            "order": 5
+          },
+          {
+            "id": "motor_speed",
+            "name": "Velocidad nominal del motor",
+            "type": "quantity_unit",
+            "unit": "RPM",
+            "unitOptions": [
+              "RPM"
+            ],
+            "required": false,
+            "group": "Motor",
+            "order": 6
+          },
+          {
+            "id": "motor_load_type",
+            "name": "Tipo de carga",
+            "description": "Descripción de la aplicación mecánica (bomba, ventilador, banda, molino, etc.).",
+            "type": "text",
+            "required": false,
+            "group": "Motor",
+            "order": 7
+          },
+          {
+            "id": "supply_voltage",
+            "name": "Tensión disponible en sitio",
+            "type": "quantity_unit",
+            "unit": "VCA",
+            "unitOptions": [
+              "VCA",
+              "VCD"
+            ],
+            "required": true,
+            "group": "Alimentación",
+            "order": 10
+          },
+          {
+            "id": "supply_phases",
+            "name": "Número de fases disponibles",
+            "type": "single_select",
+            "options": [
+              {
+                "id": "sph-1",
+                "value": "1 fase",
+                "label": "Monofásico (1 fase)"
+              },
+              {
+                "id": "sph-3",
+                "value": "3 fases",
+                "label": "Trifásico (3 fases)"
+              },
+              {
+                "id": "sph-dc",
+                "value": "CD",
+                "label": "Corriente directa"
+              }
+            ],
+            "required": true,
+            "group": "Alimentación",
+            "order": 11
+          },
+          {
+            "id": "supply_frequency",
+            "name": "Frecuencia disponible en sitio",
+            "type": "single_select",
+            "options": [
+              {
+                "id": "sfreq-60",
+                "value": "60 Hz",
+                "label": "60 Hz"
+              },
+              {
+                "id": "sfreq-50",
+                "value": "50 Hz",
+                "label": "50 Hz"
+              },
+              {
+                "id": "sfreq-otro",
+                "value": "Otra",
+                "label": "Otra / por confirmar"
+              }
+            ],
+            "required": false,
+            "group": "Alimentación",
+            "order": 12
+          },
+          {
+            "id": "starting_method",
+            "name": "Método de arranque",
+            "type": "single_select",
+            "options": [
+              {
+                "id": "st-dol",
+                "value": "arranque_directo",
+                "label": "Arranque directo"
+              },
+              {
+                "id": "st-sd",
+                "value": "estrella_triangulo",
+                "label": "Estrella-triángulo"
+              },
+              {
+                "id": "st-ss",
+                "value": "arrancador_suave",
+                "label": "Arrancador suave"
+              },
+              {
+                "id": "st-vfd",
+                "value": "variador_frecuencia",
+                "label": "Variador de frecuencia",
+                "requiresEngineeringReview": true
+              },
+              {
+                "id": "st-tbd",
+                "value": "por_determinar",
+                "label": "Por determinar mediante ingeniería",
+                "requiresEngineeringReview": true
+              }
+            ],
+            "required": true,
+            "group": "Método de arranque",
+            "order": 20,
+            "defaultValue": "variador_frecuencia"
+          },
+          {
+            "id": "ctrl_pushbuttons",
+            "name": "Botonera de operación local",
+            "type": "boolean",
+            "required": false,
+            "group": "Control",
+            "order": 30
+          },
+          {
+            "id": "ctrl_indicators",
+            "name": "Indicadores luminosos de estado",
+            "type": "boolean",
+            "required": false,
+            "group": "Control",
+            "order": 31
+          },
+          {
+            "id": "ctrl_power_monitoring",
+            "name": "Monitoreo eléctrico",
+            "description": "Medición de variables eléctricas (tensión, corriente, energía) si aplica.",
+            "type": "boolean",
+            "required": false,
+            "group": "Control",
+            "order": 32,
+            "defaultValue": true
+          },
+          {
+            "id": "ctrl_plc",
+            "name": "Controlador programable (PLC)",
+            "type": "boolean",
+            "required": false,
+            "group": "Control",
+            "order": 33
+          },
+          {
+            "id": "ctrl_hmi",
+            "name": "Interfaz operador (HMI)",
+            "type": "boolean",
+            "required": false,
+            "group": "Control",
+            "order": 34
+          },
+          {
+            "id": "ctrl_industrial_comm",
+            "name": "Comunicación industrial",
+            "type": "multi_select",
+            "options": [
+              {
+                "id": "comm-modbus-rtu",
+                "value": "Modbus RTU",
+                "label": "Modbus RTU (RS-485)"
+              },
+              {
+                "id": "comm-modbus-tcp",
+                "value": "Modbus TCP",
+                "label": "Modbus TCP"
+              },
+              {
+                "id": "comm-ethernet-ip",
+                "value": "EtherNet/IP",
+                "label": "EtherNet/IP"
+              },
+              {
+                "id": "comm-profinet",
+                "value": "PROFINET",
+                "label": "PROFINET"
+              },
+              {
+                "id": "comm-otra",
+                "value": "Otra",
+                "label": "Otra (especificar)"
+              }
+            ],
+            "required": false,
+            "group": "Control",
+            "order": 35
+          },
+          {
+            "id": "ctrl_remote_supervision",
+            "name": "Supervisión remota / telemetría",
+            "type": "boolean",
+            "required": false,
+            "group": "Control",
+            "order": 36
+          },
+          {
+            "id": "enclosure_type",
+            "name": "Tipo de gabinete",
+            "type": "single_select",
+            "options": [
+              {
+                "id": "enc-wall",
+                "value": "mural",
+                "label": "Mural"
+              },
+              {
+                "id": "enc-floor",
+                "value": "autosoportado",
+                "label": "Autosoportado"
+              },
+              {
+                "id": "enc-tbd",
+                "value": "por_definir",
+                "label": "Por definir con ingeniería"
+              }
+            ],
+            "required": false,
+            "group": "Gabinete",
+            "order": 40
+          },
+          {
+            "id": "enclosure_ip",
+            "name": "Grado de protección requerido (IP / NEMA)",
+            "description": "Ej. IP54, IP65, NEMA 12, NEMA 4X (sujeto a revisión ambiental).",
+            "type": "text",
+            "required": false,
+            "group": "Gabinete",
+            "order": 41
+          },
+          {
+            "id": "enclosure_environment",
+            "name": "Condiciones ambientales",
+            "description": "Polvo, humedad, temperatura ambiente estimada, interior/exterior o presencia de corrosivos.",
+            "type": "text",
+            "required": false,
+            "group": "Gabinete",
+            "order": 42
+          },
+          {
+            "id": "enclosure_ventilation",
+            "name": "Ventilación / disipación térmica requerida",
+            "type": "single_select",
+            "options": [
+              {
+                "id": "vent-nat",
+                "value": "natural",
+                "label": "Convección natural"
+              },
+              {
+                "id": "vent-forced",
+                "value": "forzada",
+                "label": "Ventilación forzada con filtro"
+              },
+              {
+                "id": "vent-ac",
+                "value": "aire_acondicionado",
+                "label": "Intercambiador / aire acondicionado"
+              },
+              {
+                "id": "vent-tbd",
+                "value": "por_determinar",
+                "label": "Por determinar en ingeniería"
+              }
+            ],
+            "required": false,
+            "group": "Gabinete",
+            "order": 43
+          },
+          {
+            "id": "enclosure_space",
+            "name": "Espacio disponible de montaje",
+            "description": "Dimensiones libres máximas (alto × ancho × fondo) si existe restricción física.",
+            "type": "text",
+            "required": false,
+            "group": "Gabinete",
+            "order": 44
+          },
+          {
+            "id": "safety_estop",
+            "name": "Requisitos de paro de emergencia",
+            "description": "Describe puntos de paro requeridos y categoría de seguridad solicitada. Las funciones de seguridad obligatorias se integran según evaluación de riesgo; no se consideran opcionales.",
+            "type": "text",
+            "required": true,
+            "isSafetyParameter": true,
+            "group": "Seguridad y requisitos",
+            "order": 50
+          },
+          {
+            "id": "safety_protections",
+            "name": "Protecciones requeridas",
+            "description": "Indica requerimientos particulares de protección eléctrica o del proceso. La selección y cálculo definitivo corresponde a ingeniería.",
+            "type": "text",
+            "required": false,
+            "isSafetyParameter": true,
+            "group": "Seguridad y requisitos",
+            "order": 51
+          },
+          {
+            "id": "install_conditions",
+            "name": "Condiciones de instalación",
+            "description": "Acceso, acometida, altitud, distancia aproximada al motor y restricciones de planta.",
+            "type": "text",
+            "required": false,
+            "group": "Seguridad y requisitos",
+            "order": 52
+          },
+          {
+            "id": "additional_requirements",
+            "name": "Requerimientos adicionales",
+            "type": "text",
+            "required": false,
+            "group": "Seguridad y requisitos",
+            "order": 53
+          }
+        ],
+        "rules": [
+          {
+            "id": "rule-tbd-method-review",
+            "name": "Revisión de método de arranque por definir",
+            "type": "request_engineering_review",
+            "severity": "engineering_review",
+            "enabled": true,
+            "order": 1,
+            "condition": {
+              "kind": "leaf",
+              "parameterId": "starting_method",
+              "operator": "eq",
+              "value": "por_determinar"
+            },
+            "message": "El método de arranque quedó \"Por determinar mediante ingeniería\". Se requiere revisión técnica de carga, ciclo de trabajo y alimentación antes de definir el tablero."
+          },
+          {
+            "id": "rule-vfd-review",
+            "name": "Revisión técnica para variador de frecuencia",
+            "type": "request_engineering_review",
+            "severity": "engineering_review",
+            "enabled": true,
+            "order": 2,
+            "condition": {
+              "kind": "leaf",
+              "parameterId": "starting_method",
+              "operator": "eq",
+              "value": "variador_frecuencia"
+            },
+            "message": "La integración con variador de frecuencia requiere validar disipación térmica, distancia al motor, armónicos y requerimientos de seguridad con ingeniería."
+          },
+          {
+            "id": "rule-phase-mismatch-warning",
+            "name": "Verificación de fases motor vs. alimentación",
+            "type": "show_warning",
+            "severity": "warning",
+            "enabled": true,
+            "order": 3,
+            "condition": {
+              "kind": "group",
+              "combinator": "AND",
+              "conditions": [
+                {
+                  "kind": "leaf",
+                  "parameterId": "motor_phases",
+                  "operator": "eq",
+                  "value": "3 fases"
+                },
+                {
+                  "kind": "leaf",
+                  "parameterId": "supply_phases",
+                  "operator": "eq",
+                  "value": "1 fase"
+                }
+              ]
+            },
+            "message": "El motor indicado es trifásico y la alimentación reportada es monofásica. Este caso requiere validación explícita de ingeniería eléctrica; no se asume compatibilidad automática."
+          },
+          {
+            "id": "rule-plc-or-hmi-review",
+            "name": "Revisión de arquitectura de control programable",
+            "type": "request_engineering_review",
+            "severity": "engineering_review",
+            "enabled": true,
+            "order": 4,
+            "condition": {
+              "kind": "group",
+              "combinator": "OR",
+              "conditions": [
+                {
+                  "kind": "leaf",
+                  "parameterId": "ctrl_plc",
+                  "operator": "eq",
+                  "value": true
+                },
+                {
+                  "kind": "leaf",
+                  "parameterId": "ctrl_hmi",
+                  "operator": "eq",
+                  "value": true
+                },
+                {
+                  "kind": "leaf",
+                  "parameterId": "ctrl_remote_supervision",
+                  "operator": "eq",
+                  "value": true
+                }
+              ]
+            },
+            "message": "La integración de PLC, HMI o supervisión remota requiere levantamiento de señales E/S, lógica de control y protocolo de red con ingeniería."
+          },
+          {
+            "id": "rule-star-delta-require-fla",
+            "name": "Solicitar corriente de placa para estrella-triángulo",
+            "type": "require_parameter",
+            "severity": "warning",
+            "enabled": true,
+            "order": 5,
+            "targetParameterId": "motor_fla",
+            "condition": {
+              "kind": "leaf",
+              "parameterId": "starting_method",
+              "operator": "eq",
+              "value": "estrella_triangulo"
+            },
+            "message": "Para evaluar un arranque estrella-triángulo se solicita capturar la corriente nominal de placa (FLA) y confirmar terminales accesibles en motor."
+          }
+        ],
+        "pricing": {
+          "useBasePrice": true,
+          "quantityTiers": [],
+          "authorizedDiscounts": [],
+          "optionalServiceIds": [],
+          "optionalAccessoryIds": []
+        }
+      },
+      "imageUrl": "/media/products/tablero-inteligente-control-motores/inteligente.png",
+      "media": [
+        {
+          "id": "media-ti-front",
+          "type": "photo",
+          "path": "/media/products/tablero-inteligente-control-motores/inteligente-frente.jpg",
+          "title": "Mandos y señalización del gabinete",
+          "alt": "Mandos y señalización del gabinete",
+          "category": "Ensamble",
+          "order": 1,
+          "visible": true
+        },
+        {
+          "id": "media-ti-inside",
+          "type": "photo",
+          "path": "/media/products/tablero-inteligente-control-motores/inteligente-gabinete.jpg",
+          "title": "Integración interna de componentes",
+          "alt": "Integración interna de componentes",
+          "category": "Integración",
+          "order": 2,
+          "visible": true
+        }
+      ],
+      "relatedProjectIds": [
+        "prj-gmt-tablero-inteligente"
+      ],
+      "relatedServiceIds": [
+        "srv-automatizacion",
+        "srv-iot"
+      ]
+    },
+    {
       "id": "cat-banda-modular",
       "slug": "banda-transportadora-modular-en-perfil-de-aluminio",
       "sku": "GMT-TR-100",
@@ -935,7 +1727,7 @@
       "category": "Sistemas de transporte",
       "categoryId": "cat-prod-maquinaria",
       "modality": "standard",
-      "publicationStatus": "published",
+      "publicationStatus": "archived",
       "displayOrder": 1,
       "description": "Unidad transportadora configurable en longitud y ancho con guías laterales en acero inoxidable, sensores fotoeléctricos y motorreductor lateral.",
       "specs": [
@@ -948,7 +1740,9 @@
       "basePriceMXN": 42500,
       "unit": "módulo",
       "imageUrl": "/src/assets/images/catalog_conveyor_system_1798185440157.jpg",
-      "available": true
+      "available": false,
+      "featured": false,
+      "commercialStatus": "discontinued"
     },
     {
       "id": "cat-tablero-plc",
@@ -958,7 +1752,7 @@
       "category": "Tableros de control",
       "categoryId": "cat-prod-tableros",
       "modality": "custom",
-      "publicationStatus": "published",
+      "publicationStatus": "archived",
       "displayOrder": 2,
       "description": "Gabinete armado a especificación con PLC industrial, fuentes 24 VCD, protecciones termomagnéticas, clemas etiquetadas y memoria eléctrica.",
       "specs": [
@@ -971,7 +1765,9 @@
       "basePriceMXN": null,
       "unit": "tablero",
       "imageUrl": "/src/assets/images/project_plc_retrofit_1798185439691.jpg",
-      "available": true
+      "available": false,
+      "featured": false,
+      "commercialStatus": "discontinued"
     },
     {
       "id": "cat-estacion-ensamble",
@@ -981,7 +1777,7 @@
       "category": "Celdas y estaciones",
       "categoryId": "cat-prod-automatizacion",
       "modality": "custom",
-      "publicationStatus": "published",
+      "publicationStatus": "archived",
       "displayOrder": 3,
       "description": "Estación ergonómica con prensado o sujeción neumática, verificación de presencia por cámara y pantalla táctil de recetas.",
       "specs": [
@@ -994,7 +1790,9 @@
       "basePriceMXN": null,
       "unit": "estación",
       "imageUrl": "/src/assets/images/project_custom_machinery_1798185439183.jpg",
-      "available": true
+      "available": false,
+      "featured": false,
+      "commercialStatus": "discontinued"
     },
     {
       "id": "cat-herramental-cnc",
@@ -1004,7 +1802,7 @@
       "category": "Maquinado y herramentales",
       "categoryId": "cat-prod-accesorios",
       "modality": "standard",
-      "publicationStatus": "published",
+      "publicationStatus": "archived",
       "displayOrder": 4,
       "description": "Fabricación de fijaciones, placas base, mordazas y prototipos en aluminio 6061, acero A36, acero 4140 o plásticos de ingeniería.",
       "specs": [
@@ -1017,7 +1815,9 @@
       "basePriceMXN": 18500,
       "unit": "lote base",
       "imageUrl": "/src/assets/images/project_cnc_machining_1798185439216.jpg",
-      "available": true
+      "available": false,
+      "featured": false,
+      "commercialStatus": "discontinued"
     },
     {
       "id": "cat-ingenieria-cad",
@@ -1027,7 +1827,7 @@
       "category": "Módulos de monitoreo",
       "categoryId": "cat-prod-modulos-electronicos",
       "modality": "standard",
-      "publicationStatus": "published",
+      "publicationStatus": "archived",
       "displayOrder": 5,
       "description": "Levantamiento dimensional en planta, modelado de ensambles mecánicos, simulación básica de interferencias y planos de manufactura.",
       "specs": [
@@ -1040,7 +1840,9 @@
       "basePriceMXN": 24000,
       "unit": "paquete",
       "imageUrl": "/src/assets/images/gallery_engineering_cad_1798185440562.jpg",
-      "available": true
+      "available": false,
+      "featured": false,
+      "commercialStatus": "discontinued"
     }
   ],
   "gallery": [
@@ -1101,5 +1903,5 @@
       "imageUrl": "/media/projects/rectificadora-cilindrica/rectificadora.png"
     }
   ],
-  "updatedAt": "2026-12-26T08:50:00.000Z"
+  "updatedAt": "2026-12-26T09:00:08.244Z"
 }
