@@ -19,7 +19,9 @@
     "lint": "npm --workspace=@gmt/core run lint && npm --workspace=@gmt/content run lint && npm --workspace=@gmt/ui run lint && npm --workspace=@gmt/web run lint && npm --workspace=@gmt/studio run lint && tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
-    "test:coverage": "vitest run --coverage"
+    "test:coverage": "vitest run --coverage",
+    "dev:web": "npm --workspace=@gmt/web run dev",
+    "build:web": "npm --workspace=@gmt/web run build"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

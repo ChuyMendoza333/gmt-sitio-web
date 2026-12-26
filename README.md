@@ -1,68 +1,36 @@
-# General de Maquinaria Tecnoindustrial — Sitio Web
+# General de Maquinaria Tecnoindustrial
 
-Sitio corporativo en React + Vite + TypeScript + Tailwind CSS acondicionado para **edición local**, control de versiones en **GitHub** y despliegue estático en **Cloudflare Pages** (`https://gmt-sitio-web.pages.dev/`).
+Monorepositorio de GMT Web, sitio público, y GMT Studio, aplicación administrativa local. Usa React, TypeScript, Vite y npm workspaces.
 
-## Requisitos
+## Estado de la rama
 
-- **Node.js** 20 o superior
-- **npm** (incluido con Node.js)
+La plantilla V0.6-B está en revisión. La instalación reproducible está pendiente: `npm ci` detectó que `package-lock.json` no coincide con los manifiestos y hay un conflicto entre `esbuild` y Vite. No usar esta rama para desplegar hasta corregir y verificar las dependencias.
 
-## Ejecutar en local
+## Desarrollo
 
-```bash
-npm install
-npm run dev
-```
-
-Abre la dirección que muestra la terminal (por ejemplo `http://localhost:5173`).
-
-## Cómo editar el contenido en local
-
-Todo el contenido público del sitio (empresa, SEO, servicios, proyectos, catálogo y galería) vive en un único archivo:
-
-```text
-src/data/site-content.json
-```
-
-Tienes dos formas de editarlo:
-
-### Opción A — Usando el Panel Admin (visual)
-1. Abre el sitio en local y entra a **Admin** en la barra superior.
-2. Edita proyectos, catálogo, servicios, galería, datos de contacto o SEO.
-3. Haz clic en **Guardar site-content.json** (en Chrome/Edge puedes sobrescribir directamente `src/data/site-content.json`; en otros navegadores se descarga el archivo para reemplazarlo manualmente).
-4. Los cambios quedan reflejados en el código fuente y listos para subir a GitHub.
-
-### Opción B — Directamente en tu editor (VS Code)
-1. Edita `src/data/site-content.json` con cualquier editor.
-2. Si tenías cambios temporales guardados en el navegador, en **Admin** haz clic en **Descartar cambios locales** para leer el archivo recién editado.
-
-## Cómo agregar tus propias fotografías
-
-1. Copia tus imágenes (`.jpg`, `.png`, `.webp`) dentro de `public/images/`.
-2. En el Panel Admin (o en `src/data/site-content.json`), usa la ruta relativa:
-   ```text
-   /images/nombre-de-tu-foto.jpg
-   ```
-   *(También puedes usar el botón "Subir foto" dentro del panel Admin para previsualizar una imagen desde tu computadora en el navegador.)*
-
-## Archivos clave para SEO y marca
-
-- `index.html` — Metadatos SEO, OpenGraph, Twitter Cards y JSON-LD (`EngineeringService`).
-- `public/robots.txt` — Reglas para buscadores.
-- `public/sitemap.xml` — Mapa del sitio apuntando a `https://gmt-sitio-web.pages.dev/`.
-- `public/assets/aistudio/...png` — Logotipo oficial GMT.
-
-## Publicar en GitHub y Cloudflare Pages
+Con Node.js compatible con las versiones instaladas y npm:
 
 ```bash
-npm run build
-git add .
-git commit -m "Actualizar contenido del sitio GMT"
-git push
+npm ci
+npm run dev:web
+npm run dev:studio
 ```
 
-Configuración en **Cloudflare Pages**:
-- **Build command:** `npm run build`
-- **Build output directory:** `dist`
+Web utiliza el puerto 3000 y Studio `http://127.0.0.1:3001`. Son orígenes diferentes: los datos de `localStorage` no se transfieren automáticamente. Consulta [la guía de migración](docs/V05_ORIGIN_MIGRATION.md) antes de cambiar de origen.
 
-Al hacer `git push`, Cloudflare Pages recompila y publica automáticamente los cambios de `src/data/site-content.json` y `public/images/`.
+## Contenido y publicación
+
+El contenido público vive en `packages/content/src/site-content.json`. En Studio se puede editar, validar y exportar; el JSON exportado debe incorporarse al repositorio antes de compilar. Los respaldos administrativos contienen información privada y deben mantenerse fuera del repositorio público.
+
+```bash
+npm run validate:content
+npm run lint
+npm run test
+npm run test:coverage
+npm run build:web
+npm run build:studio
+```
+
+GMT Web compila en `dist/`, directorio de salida previsto para Cloudflare Pages; GMT Studio compila en `apps/studio/dist/`. La configuración actual de rutas SPA está en `public/_redirects` y el sitemap se genera durante la compilación de Web. Revisa la configuración real de Cloudflare antes de desplegar.
+
+La arquitectura y los límites de almacenamiento se describen en [docs/MONOREPO_ARCHITECTURE.md](docs/MONOREPO_ARCHITECTURE.md) y [docs/V05_ORIGIN_MIGRATION.md](docs/V05_ORIGIN_MIGRATION.md).
