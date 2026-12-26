@@ -1,3 +1,15 @@
+# Estado de verificación independiente — 26 de diciembre de 2026
+
+La ejecución de GitHub Actions [51923149336](https://github.com/ChuyMendoza333/gmt-sitio-web/actions/runs/51923149336), sobre el commit `23d39163160ca51c4097f43039ec330bea8bf658`, completó correctamente `npm ci`, pruebas, cobertura, lint, validación de contenido y ambas compilaciones con Node.js 24. Se ejecutaron 81 pruebas en 10 archivos. La cobertura configurada fue 62.02% sentencias, 53.16% ramas, 55.94% funciones y 63.33% líneas.
+
+La revisión automatizada de archivos de texto en `dist/` no encontró las referencias administrativas conocidas configuradas en `scripts/check-web-isolation.mjs`. Esta búsqueda no demuestra la ausencia de todos los datos privados posibles ni inspecciona imágenes u otros archivos binarios.
+
+El archivo JavaScript principal de Web midió 579.65 kB (161.72 kB gzip); el de Studio, 871.23 kB (219.81 kB gzip). Vite emitió avisos de tamaño. No se realizaron pruebas manuales de interfaz para esta ejecución. Quedan pendientes pruebas de adaptadores en entorno de navegador simulado, documentación y demás criterios de aceptación de la fase 0.6; los paquetes conservan la versión 0.5.0.
+
+---
+
+## Reporte histórico incluido con V0.5.0
+
 # Reporte de Aseguramiento de Calidad (QA) — GMT V0.5.0 (Monorepo)
 
 **Proyecto:** General de Maquinaria Tecnoindustrial, S.A. de C.V. (GMT)  
