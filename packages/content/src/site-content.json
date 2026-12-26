@@ -1047,7 +1047,7 @@
     {
       "id": "gal-tablero-inteligente",
       "title": "Tablero inteligente GMT",
-      "category": "Control industrial",
+      "category": "Control eléctrico",
       "caption": "Una aplicación web para consultar desde el celular el estado del motor de la máquina.",
       "year": "2026",
       "imageUrl": "/media/projects/tablero-inteligente/inteligente.png"
@@ -1055,7 +1055,7 @@
     {
       "id": "gal-arranque-directo",
       "title": "Tablero de arranque directo",
-      "category": "Control industrial",
+      "category": "Control eléctrico",
       "caption": "Mandos de marcha y paro y protección contra sobrecarga para el motor de la máquina.",
       "year": "2026",
       "imageUrl": "/media/projects/arranque-directo/directo.jpg"
@@ -1063,7 +1063,7 @@
     {
       "id": "gal-router-cnc",
       "title": "Router CNC de tres ejes",
-      "category": "Mecatrónica",
+      "category": "Diseño CAD",
       "caption": "Diseño de la máquina e integración de la electrónica y la interfaz de control.",
       "year": "Sin fecha publicada",
       "imageUrl": "/media/projects/router-cnc/router-960.jpg"
@@ -1071,7 +1071,7 @@
     {
       "id": "gal-maquina-labiales",
       "title": "Máquina de labiales",
-      "category": "Maquinaria a medida",
+      "category": "Planta y ensamble",
       "caption": "Integración de la mesa de trabajo, los cabezales y el sistema de control.",
       "year": "Sin fecha publicada",
       "imageUrl": "/media/projects/maquina-labiales/labiales.jpg"
@@ -1079,7 +1079,7 @@
     {
       "id": "gal-escuadradora-cnc",
       "title": "Escuadradora CNC",
-      "category": "Automatización y retrofit",
+      "category": "Control eléctrico",
       "caption": "Modernización del gabinete y del control eléctrico de la máquina.",
       "year": "Sin fecha publicada",
       "imageUrl": "/media/projects/escuadradora-cnc/escuadradora.png"
@@ -1087,7 +1087,7 @@
     {
       "id": "gal-cubierta-dos-aguas",
       "title": "Cubierta a dos aguas",
-      "category": "Cálculo estructural",
+      "category": "Diseño CAD",
       "caption": "Modelo tridimensional y análisis de una cubierta metálica bajo las cargas del proyecto.",
       "year": "Sin fecha publicada",
       "imageUrl": "/media/projects/cubierta-dos-aguas/tejado.png"
@@ -1095,7 +1095,7 @@
     {
       "id": "gal-rectificadora-cilindrica",
       "title": "Rectificadora cilíndrica",
-      "category": "Diseño mecánico",
+      "category": "Diseño CAD",
       "caption": "Diseño mecánico de una rectificadora industrial y su unidad hidráulica.",
       "year": "Sin fecha publicada",
       "imageUrl": "/media/projects/rectificadora-cilindrica/rectificadora.png"
