@@ -1,0 +1,42 @@
+name: GMT comprobación de dependencias
+on:
+  push:
+    branches:
+      - develop/v0.6
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Ajustar dependencia y regenerar lockfile
+        run: |
+          npm pkg set 'devDependencies.esbuild=^0.28.0'
+          npm install --package-lock-only --no-audit --no-fund
+      - name: Instalar dependencias
+        run: npm ci --no-audit --no-fund
+      - name: Pruebas
+        run: npm run test
+      - name: Cobertura
+        run: npm run test:coverage
+      - name: Análisis
+        run: npm run lint
+      - name: Validación de contenido
+        run: npm run validate:content
+      - name: Compilar web
+        run: npm run build:web
+      - name: Compilar Studio
+        run: npm run build:studio
+      - name: Guardar archivos generados
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gmt-dependencias
+          path: |
+            package.json
+            package-lock.json
+          if-no-files-found: error
