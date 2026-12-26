@@ -56,7 +56,7 @@ export function ProductVariantSelector({
           Selección de variante
         </h3>
         <p className="mt-0.5 text-xs text-[#94A3B8]">
-          Las propiedades no sobrescritas se heredan automáticamente del producto principal.
+          Selecciona la presentación que necesitas. Confirma los datos de tu equipo al solicitar la cotización.
         </p>
       </div>
 
@@ -127,7 +127,7 @@ export function ProductVariantSelector({
                 <p className="mt-0.5 text-xs font-medium text-[#F1F5F9]">{variant.name}</p>
                 <p className="mt-0.5 text-[11px] text-[#94A3B8]">
                   {PRODUCT_COMMERCIAL_STATUS_LABELS[eff.commercialStatus]}
-                  {eff.inheritedPrice ? ' · Precio heredado' : ''}
+                  
                 </p>
               </div>
               <div className="shrink-0 text-right">

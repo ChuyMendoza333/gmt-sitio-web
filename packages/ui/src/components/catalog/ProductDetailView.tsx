@@ -163,7 +163,7 @@ export function ProductDetailView({
               alt={item.name}
               fallbackTitle={item.name}
               loading="eager"
-              className="aspect-[4/3] w-full object-cover"
+              className="aspect-[4/3] w-full object-contain"
             />
           </div>
 

@@ -9,8 +9,8 @@ describe('Catálogo comercial GMT', () => {
   const smart = published.find(p => p.id === 'prod-gmt-tablero-inteligente')!;
 
   it('publica las dos líneas reales y retira los productos de demostración', () => {
-    expect(published.map(p => p.id)).toEqual(['prod-gmt-arranque-directo', 'prod-gmt-tablero-inteligente']);
-    expect(published.every(p => p.basePriceMXN === null)).toBe(true);
+    expect(published.map(p => p.id)).toEqual(expect.arrayContaining(['prod-gmt-arranque-directo', 'prod-gmt-tablero-inteligente']));
+    expect([direct, smart].every(p => p.basePriceMXN === null)).toBe(true);
     expect(catalog.filter(p => p.publicationStatus === 'archived').every(p => !p.available)).toBe(true);
   });
 

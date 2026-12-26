@@ -245,7 +245,7 @@ export function CatalogSection({
             </button>
           </div>
         ) : (
-          <div className="mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className={`mt-10 grid grid-cols-1 gap-6 md:grid-cols-2 ${filtered.length >= 3 ? 'lg:grid-cols-3' : ''}`}>
             {filtered.map((item, idx) => {
               const added = isInCart(item.id);
               const detailPath = `/catalogo/${getCatalogSlug(item)}`;
@@ -266,7 +266,7 @@ export function CatalogSection({
                         src={item.imageUrl}
                         alt={item.name}
                         fallbackTitle={item.name}
-                        className="aspect-[4/3] w-full object-cover transition-transform duration-500 ease-out group-hover:scale-[1.04]"
+                        className="aspect-[4/3] w-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.025]"
                       />
                     </Link>
 

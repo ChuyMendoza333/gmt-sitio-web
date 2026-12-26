@@ -29,6 +29,13 @@ jobs:
         run: node scripts/check-web-isolation.mjs
       - name: Compilar Studio
         run: npm run build:studio
+      - name: Guardar compilación pública validada
+        uses: actions/upload-artifact@v4
+        with:
+          name: gmt-web-preview
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
       - name: Guardar archivos generados
         if: always()
         uses: actions/upload-artifact@v4
