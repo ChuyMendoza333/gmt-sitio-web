@@ -7,12 +7,12 @@
     "heroTitle": "Ingeniería mecánica, automatización y maquinaria construida para operar sin pausas.",
     "heroSubtitle": "Diseñamos en SolidWorks, fabricamos maquinaria a la medida, integramos control PLC/HMI y desarrollamos sistemas embebidos e IoT industrial (ESP32, STM32, Modbus y TCP/IP) para plantas en México.",
     "email": "contacto@gmtecnoindustrial.mx",
-    "phone": "+52 (55) 0000 0000",
-    "whatsapp": "+52 55 0000 0000",
+    "phone": "+52 595 931 1678",
+    "whatsapp": "+52 595 931 1678",
     "city": "La Magdalena Panoaya, Estado de México",
     "country": "México",
     "schedule": "Lunes a viernes, 8:30 – 18:00 h",
-    "githubRepoHint": "github.com/tu-organizacion/gmt-sitio-web",
+    "githubRepoHint": "github.com/ChuyMendoza333/gmt-sitio-web",
     "cloudflareHint": "https://gmt-sitio-web.pages.dev/",
     "seoTitle": "General de Maquinaria Tecnoindustrial – Ingeniería y Automatización",
     "seoDescription": "Diseño mecánico en SolidWorks, automatización PLC/HMI, maquinaria a la medida, retrofits y sistemas embebidos IoT (ESP32/STM32) en México.",
@@ -25,12 +25,42 @@
       "slug": "ingenieria-mecanica",
       "order": 1,
       "subcategories": [
-        { "id": "sub-diseno-maquinaria", "name": "Diseño de maquinaria", "slug": "diseno-de-maquinaria", "order": 1 },
-        { "id": "sub-cad-3d", "name": "Diseño CAD 3D", "slug": "diseno-cad-3d", "order": 2 },
-        { "id": "sub-ingenieria-inversa", "name": "Ingeniería inversa", "slug": "ingenieria-inversa", "order": 3 },
-        { "id": "sub-analisis-simulacion", "name": "Análisis y simulación", "slug": "analisis-y-simulacion", "order": 4 },
-        { "id": "sub-mecanismos", "name": "Desarrollo de mecanismos", "slug": "desarrollo-de-mecanismos", "order": 5 },
-        { "id": "sub-dfm", "name": "Diseño para manufactura", "slug": "diseno-para-manufactura", "order": 6 }
+        {
+          "id": "sub-diseno-maquinaria",
+          "name": "Diseño de maquinaria",
+          "slug": "diseno-de-maquinaria",
+          "order": 1
+        },
+        {
+          "id": "sub-cad-3d",
+          "name": "Diseño CAD 3D",
+          "slug": "diseno-cad-3d",
+          "order": 2
+        },
+        {
+          "id": "sub-ingenieria-inversa",
+          "name": "Ingeniería inversa",
+          "slug": "ingenieria-inversa",
+          "order": 3
+        },
+        {
+          "id": "sub-analisis-simulacion",
+          "name": "Análisis y simulación",
+          "slug": "analisis-y-simulacion",
+          "order": 4
+        },
+        {
+          "id": "sub-mecanismos",
+          "name": "Desarrollo de mecanismos",
+          "slug": "desarrollo-de-mecanismos",
+          "order": 5
+        },
+        {
+          "id": "sub-dfm",
+          "name": "Diseño para manufactura",
+          "slug": "diseno-para-manufactura",
+          "order": 6
+        }
       ]
     },
     {
@@ -39,10 +69,30 @@
       "slug": "robotica-y-mecatronica",
       "order": 2,
       "subcategories": [
-        { "id": "sub-sistemas-mecatronicos", "name": "Desarrollo de sistemas mecatrónicos", "slug": "desarrollo-de-sistemas-mecatronicos", "order": 1 },
-        { "id": "sub-integracion-robotica", "name": "Integración robótica", "slug": "integracion-robotica", "order": 2 },
-        { "id": "sub-electromecanicos", "name": "Sistemas electromecánicos", "slug": "sistemas-electromecanicos", "order": 3 },
-        { "id": "sub-control-movimiento", "name": "Control de movimiento", "slug": "control-de-movimiento", "order": 4 }
+        {
+          "id": "sub-sistemas-mecatronicos",
+          "name": "Desarrollo de sistemas mecatrónicos",
+          "slug": "desarrollo-de-sistemas-mecatronicos",
+          "order": 1
+        },
+        {
+          "id": "sub-integracion-robotica",
+          "name": "Integración robótica",
+          "slug": "integracion-robotica",
+          "order": 2
+        },
+        {
+          "id": "sub-electromecanicos",
+          "name": "Sistemas electromecánicos",
+          "slug": "sistemas-electromecanicos",
+          "order": 3
+        },
+        {
+          "id": "sub-control-movimiento",
+          "name": "Control de movimiento",
+          "slug": "control-de-movimiento",
+          "order": 4
+        }
       ]
     },
     {
@@ -51,12 +101,42 @@
       "slug": "automatizacion-industrial",
       "order": 3,
       "subcategories": [
-        { "id": "sub-automatizacion-maq", "name": "Automatización de maquinaria", "slug": "automatizacion-de-maquinaria", "order": 1 },
-        { "id": "sub-plc-hmi", "name": "Programación PLC y HMI", "slug": "programacion-plc-y-hmi", "order": 2 },
-        { "id": "sub-tableros-electricos", "name": "Tableros eléctricos", "slug": "tableros-electricos", "order": 3 },
-        { "id": "sub-control-motores", "name": "Control de motores", "slug": "control-de-motores", "order": 4 },
-        { "id": "sub-vfd", "name": "Integración de variadores de frecuencia", "slug": "integracion-de-variadores-de-frecuencia", "order": 5 },
-        { "id": "sub-instrumentacion", "name": "Instrumentación industrial", "slug": "instrumentacion-industrial", "order": 6 }
+        {
+          "id": "sub-automatizacion-maq",
+          "name": "Automatización de maquinaria",
+          "slug": "automatizacion-de-maquinaria",
+          "order": 1
+        },
+        {
+          "id": "sub-plc-hmi",
+          "name": "Programación PLC y HMI",
+          "slug": "programacion-plc-y-hmi",
+          "order": 2
+        },
+        {
+          "id": "sub-tableros-electricos",
+          "name": "Tableros eléctricos",
+          "slug": "tableros-electricos",
+          "order": 3
+        },
+        {
+          "id": "sub-control-motores",
+          "name": "Control de motores",
+          "slug": "control-de-motores",
+          "order": 4
+        },
+        {
+          "id": "sub-vfd",
+          "name": "Integración de variadores de frecuencia",
+          "slug": "integracion-de-variadores-de-frecuencia",
+          "order": 5
+        },
+        {
+          "id": "sub-instrumentacion",
+          "name": "Instrumentación industrial",
+          "slug": "instrumentacion-industrial",
+          "order": 6
+        }
       ]
     },
     {
@@ -65,10 +145,30 @@
       "slug": "modernizacion-industrial",
       "order": 4,
       "subcategories": [
-        { "id": "sub-retrofit-cnc", "name": "Retrofit CNC", "slug": "retrofit-cnc", "order": 1 },
-        { "id": "sub-modernizacion-control", "name": "Modernización de sistemas de control", "slug": "modernizacion-de-sistemas-de-control", "order": 2 },
-        { "id": "sub-migracion-tecnologias", "name": "Migración de tecnologías", "slug": "migracion-de-tecnologias", "order": 3 },
-        { "id": "sub-recuperacion-maq", "name": "Recuperación de maquinaria", "slug": "recuperacion-de-maquinaria", "order": 4 }
+        {
+          "id": "sub-retrofit-cnc",
+          "name": "Retrofit CNC",
+          "slug": "retrofit-cnc",
+          "order": 1
+        },
+        {
+          "id": "sub-modernizacion-control",
+          "name": "Modernización de sistemas de control",
+          "slug": "modernizacion-de-sistemas-de-control",
+          "order": 2
+        },
+        {
+          "id": "sub-migracion-tecnologias",
+          "name": "Migración de tecnologías",
+          "slug": "migracion-de-tecnologias",
+          "order": 3
+        },
+        {
+          "id": "sub-recuperacion-maq",
+          "name": "Recuperación de maquinaria",
+          "slug": "recuperacion-de-maquinaria",
+          "order": 4
+        }
       ]
     },
     {
@@ -77,11 +177,36 @@
       "slug": "sistemas-embebidos-y-electronica",
       "order": 5,
       "subcategories": [
-        { "id": "sub-hardware", "name": "Desarrollo de hardware", "slug": "desarrollo-de-hardware", "order": 1 },
-        { "id": "sub-firmware", "name": "Desarrollo de firmware", "slug": "desarrollo-de-firmware", "order": 2 },
-        { "id": "sub-controladores", "name": "Controladores personalizados", "slug": "controladores-personalizados", "order": 3 },
-        { "id": "sub-sensores-actuadores", "name": "Integración de sensores y actuadores", "slug": "integracion-de-sensores-y-actuadores", "order": 4 },
-        { "id": "sub-protocolos", "name": "Protocolos industriales", "slug": "protocolos-industriales", "order": 5 }
+        {
+          "id": "sub-hardware",
+          "name": "Desarrollo de hardware",
+          "slug": "desarrollo-de-hardware",
+          "order": 1
+        },
+        {
+          "id": "sub-firmware",
+          "name": "Desarrollo de firmware",
+          "slug": "desarrollo-de-firmware",
+          "order": 2
+        },
+        {
+          "id": "sub-controladores",
+          "name": "Controladores personalizados",
+          "slug": "controladores-personalizados",
+          "order": 3
+        },
+        {
+          "id": "sub-sensores-actuadores",
+          "name": "Integración de sensores y actuadores",
+          "slug": "integracion-de-sensores-y-actuadores",
+          "order": 4
+        },
+        {
+          "id": "sub-protocolos",
+          "name": "Protocolos industriales",
+          "slug": "protocolos-industriales",
+          "order": 5
+        }
       ]
     },
     {
@@ -90,11 +215,36 @@
       "slug": "software-e-integracion-digital",
       "order": 6,
       "subcategories": [
-        { "id": "sub-apps-industriales", "name": "Aplicaciones industriales", "slug": "aplicaciones-industriales", "order": 1 },
-        { "id": "sub-supervision", "name": "Interfaces de supervisión", "slug": "interfaces-de-supervision", "order": 2 },
-        { "id": "sub-iot", "name": "IoT industrial", "slug": "iot-industrial", "order": 3 },
-        { "id": "sub-telemetria", "name": "Telemetría", "slug": "telemetria", "order": 4 },
-        { "id": "sub-hw-sw", "name": "Integración hardware-software", "slug": "integracion-hardware-software", "order": 5 }
+        {
+          "id": "sub-apps-industriales",
+          "name": "Aplicaciones industriales",
+          "slug": "aplicaciones-industriales",
+          "order": 1
+        },
+        {
+          "id": "sub-supervision",
+          "name": "Interfaces de supervisión",
+          "slug": "interfaces-de-supervision",
+          "order": 2
+        },
+        {
+          "id": "sub-iot",
+          "name": "IoT industrial",
+          "slug": "iot-industrial",
+          "order": 3
+        },
+        {
+          "id": "sub-telemetria",
+          "name": "Telemetría",
+          "slug": "telemetria",
+          "order": 4
+        },
+        {
+          "id": "sub-hw-sw",
+          "name": "Integración hardware-software",
+          "slug": "integracion-hardware-software",
+          "order": 5
+        }
       ]
     },
     {
@@ -103,10 +253,30 @@
       "slug": "manufactura-y-prototipado",
       "order": 7,
       "subcategories": [
-        { "id": "sub-prototipos", "name": "Desarrollo de prototipos", "slug": "desarrollo-de-prototipos", "order": 1 },
-        { "id": "sub-archivos-fab", "name": "Preparación de archivos para fabricación", "slug": "preparacion-de-archivos-para-fabricacion", "order": 2 },
-        { "id": "sub-corte-laser", "name": "Diseño para corte láser", "slug": "diseno-para-corte-laser", "order": 3 },
-        { "id": "sub-integracion-proc", "name": "Integración de procesos de manufactura", "slug": "integracion-de-procesos-de-manufactura", "order": 4 }
+        {
+          "id": "sub-prototipos",
+          "name": "Desarrollo de prototipos",
+          "slug": "desarrollo-de-prototipos",
+          "order": 1
+        },
+        {
+          "id": "sub-archivos-fab",
+          "name": "Preparación de archivos para fabricación",
+          "slug": "preparacion-de-archivos-para-fabricacion",
+          "order": 2
+        },
+        {
+          "id": "sub-corte-laser",
+          "name": "Diseño para corte láser",
+          "slug": "diseno-para-corte-laser",
+          "order": 3
+        },
+        {
+          "id": "sub-integracion-proc",
+          "name": "Integración de procesos de manufactura",
+          "slug": "integracion-de-procesos-de-manufactura",
+          "order": 4
+        }
       ]
     }
   ],
@@ -203,27 +373,396 @@
     }
   ],
   "projectCategories": [
-    { "id": "cat-prj-maquinaria", "name": "Diseño y fabricación de maquinaria", "slug": "diseno-y-fabricacion-de-maquinaria", "order": 1 },
-    { "id": "cat-prj-automatizacion", "name": "Automatización industrial", "slug": "automatizacion-industrial", "order": 2 },
-    { "id": "cat-prj-robotica", "name": "Robótica y mecatrónica", "slug": "robotica-y-mecatronica", "order": 3 },
-    { "id": "cat-prj-retrofit-cnc", "name": "Retrofit CNC", "slug": "retrofit-cnc", "order": 4 },
-    { "id": "cat-prj-tableros", "name": "Tableros eléctricos", "slug": "tableros-electricos", "order": 5 },
-    { "id": "cat-prj-embebidos", "name": "Sistemas embebidos", "slug": "sistemas-embebidos", "order": 6 },
-    { "id": "cat-prj-electronica", "name": "Electrónica industrial", "slug": "electronica-industrial", "order": 7 },
-    { "id": "cat-prj-software", "name": "Software industrial", "slug": "software-industrial", "order": 8 },
-    { "id": "cat-prj-iot", "name": "IoT y telemetría", "slug": "iot-y-telemetria", "order": 9 },
-    { "id": "cat-prj-mecanico", "name": "Diseño mecánico", "slug": "diseno-mecanico", "order": 10 },
-    { "id": "cat-prj-prototipado", "name": "Prototipado y manufactura", "slug": "prototipado-y-manufactura", "order": 11 },
-    { "id": "cat-prj-integracion", "name": "Integración de sistemas", "slug": "integracion-de-sistemas", "order": 12 }
+    {
+      "id": "cat-prj-maquinaria",
+      "name": "Diseño y fabricación de maquinaria",
+      "slug": "diseno-y-fabricacion-de-maquinaria",
+      "order": 1
+    },
+    {
+      "id": "cat-prj-automatizacion",
+      "name": "Automatización industrial",
+      "slug": "automatizacion-industrial",
+      "order": 2
+    },
+    {
+      "id": "cat-prj-robotica",
+      "name": "Robótica y mecatrónica",
+      "slug": "robotica-y-mecatronica",
+      "order": 3
+    },
+    {
+      "id": "cat-prj-retrofit-cnc",
+      "name": "Retrofit CNC",
+      "slug": "retrofit-cnc",
+      "order": 4
+    },
+    {
+      "id": "cat-prj-tableros",
+      "name": "Tableros eléctricos",
+      "slug": "tableros-electricos",
+      "order": 5
+    },
+    {
+      "id": "cat-prj-embebidos",
+      "name": "Sistemas embebidos",
+      "slug": "sistemas-embebidos",
+      "order": 6
+    },
+    {
+      "id": "cat-prj-electronica",
+      "name": "Electrónica industrial",
+      "slug": "electronica-industrial",
+      "order": 7
+    },
+    {
+      "id": "cat-prj-software",
+      "name": "Software industrial",
+      "slug": "software-industrial",
+      "order": 8
+    },
+    {
+      "id": "cat-prj-iot",
+      "name": "IoT y telemetría",
+      "slug": "iot-y-telemetria",
+      "order": 9
+    },
+    {
+      "id": "cat-prj-mecanico",
+      "name": "Diseño mecánico",
+      "slug": "diseno-mecanico",
+      "order": 10
+    },
+    {
+      "id": "cat-prj-prototipado",
+      "name": "Prototipado y manufactura",
+      "slug": "prototipado-y-manufactura",
+      "order": 11
+    },
+    {
+      "id": "cat-prj-integracion",
+      "name": "Integración de sistemas",
+      "slug": "integracion-de-sistemas",
+      "order": 12
+    }
   ],
   "projects": [
+    {
+      "id": "prj-gmt-tablero-inteligente",
+      "slug": "tablero-inteligente",
+      "title": "Tablero inteligente GMT",
+      "category": "Control industrial",
+      "categoryId": "cat-prj-tableros",
+      "publicationStatus": "published",
+      "displayOrder": 1,
+      "sector": "Supervisión de motores",
+      "year": "2026",
+      "location": "No publicada",
+      "summary": "Una aplicación web para consultar desde el celular el estado del motor de la máquina.",
+      "challenge": "",
+      "solution": "Integración de gabinete, mandos y aplicación de supervisión.",
+      "outcome": "Demostración de estados de marcha y espera; configuración y autodiagnóstico según el equipo.",
+      "specs": [
+        "Motor supervisado mediante aplicación web",
+        "Mandos y señalización en gabinete"
+      ],
+      "imageUrl": "/media/projects/tablero-inteligente/inteligente.png",
+      "featured": true,
+      "media": [
+        {
+          "id": "tablero-inteligente-cover",
+          "type": "photo",
+          "path": "/media/projects/tablero-inteligente/inteligente.png",
+          "title": "Tablero inteligente GMT",
+          "alt": "Tablero inteligente GMT",
+          "category": "Producto terminado",
+          "order": 1,
+          "visible": true
+        },
+        {
+          "id": "tablero-inteligente-media-1",
+          "type": "photo",
+          "path": "/media/projects/tablero-inteligente/inteligente-frente.jpg",
+          "title": "Mandos y señalización del gabinete",
+          "category": "Ensamble",
+          "order": 2,
+          "visible": true,
+          "alt": "Mandos y señalización del gabinete"
+        },
+        {
+          "id": "tablero-inteligente-media-2",
+          "type": "photo",
+          "path": "/media/projects/tablero-inteligente/inteligente-gabinete.jpg",
+          "title": "Integración de componentes del gabinete",
+          "category": "Integración",
+          "order": 3,
+          "visible": true,
+          "alt": "Integración de componentes del gabinete"
+        },
+        {
+          "id": "tablero-inteligente-media-3",
+          "type": "video",
+          "path": "/media/projects/tablero-inteligente/inteligente.mp4",
+          "title": "Demostración del tablero",
+          "category": "Pruebas",
+          "order": 4,
+          "visible": true,
+          "coverImageUrl": "/media/projects/tablero-inteligente/inteligente.png"
+        }
+      ]
+    },
+    {
+      "id": "prj-gmt-arranque-directo",
+      "slug": "arranque-directo",
+      "title": "Tablero de arranque directo",
+      "category": "Control industrial",
+      "categoryId": "cat-prj-tableros",
+      "publicationStatus": "published",
+      "displayOrder": 2,
+      "sector": "Control de motores",
+      "year": "2026",
+      "location": "No publicada",
+      "summary": "Mandos de marcha y paro y protección contra sobrecarga para el motor de la máquina.",
+      "challenge": "",
+      "solution": "Tablero con mando y protección seleccionada de acuerdo con la corriente nominal del motor.",
+      "outcome": "Prueba en banco del tablero conectado a un motor.",
+      "specs": [
+        "Método: arranque directo",
+        "Mando: marcha y paro",
+        "Protección contra sobrecarga"
+      ],
+      "imageUrl": "/media/projects/arranque-directo/directo.jpg",
+      "featured": true,
+      "media": [
+        {
+          "id": "arranque-directo-cover",
+          "type": "photo",
+          "path": "/media/projects/arranque-directo/directo.jpg",
+          "title": "Tablero de arranque directo",
+          "alt": "Tablero de arranque directo",
+          "category": "Producto terminado",
+          "order": 1,
+          "visible": true
+        },
+        {
+          "id": "arranque-directo-media-1",
+          "type": "photo",
+          "path": "/media/projects/arranque-directo/directo-motor.jpg",
+          "title": "Prueba en banco",
+          "category": "Pruebas",
+          "order": 2,
+          "visible": true,
+          "alt": "Prueba en banco"
+        },
+        {
+          "id": "arranque-directo-media-2",
+          "type": "photo",
+          "path": "/media/projects/arranque-directo/directo-interior.jpg",
+          "title": "Componentes de mando y potencia",
+          "category": "Ensamble",
+          "order": 3,
+          "visible": true,
+          "alt": "Componentes de mando y potencia"
+        },
+        {
+          "id": "arranque-directo-media-3",
+          "type": "video",
+          "path": "/media/projects/arranque-directo/directo.mp4",
+          "title": "Demostración de arranque directo",
+          "category": "Pruebas",
+          "order": 4,
+          "visible": true,
+          "coverImageUrl": "/media/projects/arranque-directo/directo.jpg"
+        }
+      ]
+    },
+    {
+      "id": "prj-gmt-router-cnc",
+      "slug": "router-cnc",
+      "title": "Router CNC de tres ejes",
+      "category": "Mecatrónica",
+      "categoryId": "cat-prj-robotica",
+      "publicationStatus": "published",
+      "displayOrder": 3,
+      "sector": "Manufactura CNC",
+      "year": "Sin fecha publicada",
+      "location": "No publicada",
+      "summary": "Diseño de la máquina e integración de la electrónica y la interfaz de control.",
+      "challenge": "",
+      "solution": "Diseño de bastidor, puente, cabezal y mesa de trabajo.",
+      "outcome": "Render del diseño.",
+      "specs": [
+        "Tres ejes",
+        "Mecánica, electrónica y control"
+      ],
+      "imageUrl": "/media/projects/router-cnc/router-960.jpg",
+      "featured": true,
+      "media": [
+        {
+          "id": "router-cnc-cover",
+          "type": "cad_render",
+          "path": "/media/projects/router-cnc/router-960.jpg",
+          "title": "Router CNC de tres ejes",
+          "alt": "Router CNC de tres ejes",
+          "category": "Diseño",
+          "order": 1,
+          "visible": true
+        },
+        {
+          "id": "router-cnc-media-1",
+          "type": "cad_render",
+          "path": "/media/projects/router-cnc/router.png",
+          "title": "Modelo del router CNC",
+          "category": "Diseño",
+          "order": 2,
+          "visible": true,
+          "alt": "Modelo del router CNC"
+        }
+      ]
+    },
+    {
+      "id": "prj-gmt-maquina-labiales",
+      "slug": "maquina-labiales",
+      "title": "Máquina de labiales",
+      "category": "Maquinaria a medida",
+      "categoryId": "cat-prj-maquinaria",
+      "publicationStatus": "published",
+      "displayOrder": 4,
+      "sector": "Fabricación de labiales",
+      "year": "Sin fecha publicada",
+      "location": "No publicada",
+      "summary": "Integración de la mesa de trabajo, los cabezales y el sistema de control.",
+      "challenge": "",
+      "solution": "Disposición de los cabezales y mandos en la mesa de trabajo.",
+      "outcome": "Fotografía del equipo montado.",
+      "specs": [
+        "Aplicación: fabricación de labiales",
+        "Alcance: mecánica y control"
+      ],
+      "imageUrl": "/media/projects/maquina-labiales/labiales.jpg",
+      "featured": false,
+      "media": [
+        {
+          "id": "maquina-labiales-cover",
+          "type": "photo",
+          "path": "/media/projects/maquina-labiales/labiales.jpg",
+          "title": "Máquina de labiales",
+          "alt": "Máquina de labiales",
+          "category": "Producto terminado",
+          "order": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "prj-gmt-escuadradora-cnc",
+      "slug": "escuadradora-cnc",
+      "title": "Escuadradora CNC",
+      "category": "Automatización y retrofit",
+      "categoryId": "cat-prj-retrofit-cnc",
+      "publicationStatus": "published",
+      "displayOrder": 5,
+      "sector": "Maquinaria CNC",
+      "year": "Sin fecha publicada",
+      "location": "No publicada",
+      "summary": "Modernización del gabinete y del control eléctrico de la máquina.",
+      "challenge": "",
+      "solution": "Distribución de componentes eléctricos en gabinete.",
+      "outcome": "Evidencia del interior del gabinete.",
+      "specs": [
+        "Modernización eléctrica",
+        "Gabinete de control"
+      ],
+      "imageUrl": "/media/projects/escuadradora-cnc/escuadradora.png",
+      "featured": false,
+      "media": [
+        {
+          "id": "escuadradora-cnc-cover",
+          "type": "photo",
+          "path": "/media/projects/escuadradora-cnc/escuadradora.png",
+          "title": "Escuadradora CNC",
+          "alt": "Escuadradora CNC",
+          "category": "Producto terminado",
+          "order": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "prj-gmt-cubierta-dos-aguas",
+      "slug": "cubierta-dos-aguas",
+      "title": "Cubierta a dos aguas",
+      "category": "Cálculo estructural",
+      "categoryId": "cat-prj-mecanico",
+      "publicationStatus": "published",
+      "displayOrder": 6,
+      "sector": "Estructuras metálicas",
+      "year": "Sin fecha publicada",
+      "location": "No publicada",
+      "summary": "Modelo tridimensional y análisis de una cubierta metálica bajo las cargas del proyecto.",
+      "challenge": "",
+      "solution": "Modelado de la estructura, cargas aplicadas y puntos de apoyo.",
+      "outcome": "Evidencia del modelo de ingeniería.",
+      "specs": [
+        "Geometría: dos aguas",
+        "Alcance: modelado y análisis"
+      ],
+      "imageUrl": "/media/projects/cubierta-dos-aguas/tejado.png",
+      "featured": false,
+      "media": [
+        {
+          "id": "cubierta-dos-aguas-cover",
+          "type": "cad_render",
+          "path": "/media/projects/cubierta-dos-aguas/tejado.png",
+          "title": "Cubierta a dos aguas",
+          "alt": "Cubierta a dos aguas",
+          "category": "Diseño",
+          "order": 1,
+          "visible": true
+        }
+      ]
+    },
+    {
+      "id": "prj-gmt-rectificadora-cilindrica",
+      "slug": "rectificadora-cilindrica",
+      "title": "Rectificadora cilíndrica",
+      "category": "Diseño mecánico",
+      "categoryId": "cat-prj-mecanico",
+      "publicationStatus": "published",
+      "displayOrder": 7,
+      "sector": "Maquinaria industrial",
+      "year": "Sin fecha publicada",
+      "location": "No publicada",
+      "summary": "Diseño mecánico de una rectificadora industrial y su unidad hidráulica.",
+      "challenge": "",
+      "solution": "Modelo del conjunto de la máquina y la integración de sus mecanismos.",
+      "outcome": "Evidencia del modelo 3D.",
+      "specs": [
+        "Rectificadora industrial",
+        "Unidad hidráulica"
+      ],
+      "imageUrl": "/media/projects/rectificadora-cilindrica/rectificadora.png",
+      "featured": false,
+      "media": [
+        {
+          "id": "rectificadora-cilindrica-cover",
+          "type": "cad_render",
+          "path": "/media/projects/rectificadora-cilindrica/rectificadora.png",
+          "title": "Rectificadora cilíndrica",
+          "alt": "Rectificadora cilíndrica",
+          "category": "Diseño",
+          "order": 1,
+          "visible": true
+        }
+      ]
+    },
     {
       "id": "prj-celda-inspeccion",
       "slug": "estacion-automatizada-de-ensamble-e-inspeccion-optica",
       "title": "Estación automatizada de ensamble e inspección óptica",
       "category": "Maquinaria a la medida",
       "categoryId": "cat-prj-maquinaria",
-      "publicationStatus": "published",
+      "publicationStatus": "draft",
       "displayOrder": 1,
       "sector": "Sector automotriz",
       "year": "2026",
@@ -239,7 +778,7 @@
         "Protecciones perimetrales con enclavamiento"
       ],
       "imageUrl": "/src/assets/images/project_custom_machinery_1798185439183.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "prj-retrofit-tablero",
@@ -247,7 +786,7 @@
       "title": "Migración de control y tablero principal multieje",
       "category": "Retrofit y control",
       "categoryId": "cat-prj-tableros",
-      "publicationStatus": "published",
+      "publicationStatus": "draft",
       "displayOrder": 2,
       "sector": "Manufactura metalmecánica",
       "year": "2026",
@@ -263,7 +802,7 @@
         "Documentación eléctrica completa as-built"
       ],
       "imageUrl": "/src/assets/images/project_plc_retrofit_1798185439691.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "prj-maquinado-5ejes",
@@ -271,7 +810,7 @@
       "title": "Dispositivos y carcasas de precisión en aluminio maquinado",
       "category": "Manufactura CNC",
       "categoryId": "cat-prj-prototipado",
-      "publicationStatus": "published",
+      "publicationStatus": "draft",
       "displayOrder": 3,
       "sector": "Electrónica industrial",
       "year": "2025",
@@ -287,7 +826,7 @@
         "Acabado superficial uniforme sin rebabas"
       ],
       "imageUrl": "/src/assets/images/project_cnc_machining_1798185439216.jpg",
-      "featured": true
+      "featured": false
     },
     {
       "id": "prj-celda-robotica",
@@ -295,7 +834,7 @@
       "title": "Integración de celda robótica para transferencia de piezas",
       "category": "Automatización",
       "categoryId": "cat-prj-robotica",
-      "publicationStatus": "published",
+      "publicationStatus": "draft",
       "displayOrder": 4,
       "sector": "Industria de manufactura",
       "year": "2025",
@@ -315,16 +854,76 @@
     }
   ],
   "catalogCategories": [
-    { "id": "cat-prod-tableros", "name": "Tableros eléctricos", "slug": "tableros-electricos", "parentId": null, "order": 1 },
-    { "id": "cat-prod-arrancadores", "name": "Arrancadores de motores", "slug": "arrancadores-de-motores", "parentId": null, "order": 2 },
-    { "id": "cat-prod-control-inteligente", "name": "Sistemas de control inteligente", "slug": "sistemas-de-control-inteligente", "parentId": null, "order": 3 },
-    { "id": "cat-prod-controladores", "name": "Controladores industriales", "slug": "controladores-industriales", "parentId": null, "order": 4 },
-    { "id": "cat-prod-modulos-electronicos", "name": "Módulos electrónicos", "slug": "modulos-electronicos", "parentId": null, "order": 5 },
-    { "id": "cat-prod-instrumentacion", "name": "Instrumentación", "slug": "instrumentacion", "parentId": null, "order": 6 },
-    { "id": "cat-prod-automatizacion", "name": "Sistemas de automatización", "slug": "sistemas-de-automatizacion", "parentId": null, "order": 7 },
-    { "id": "cat-prod-maquinaria", "name": "Maquinaria industrial", "slug": "maquinaria-industrial", "parentId": null, "order": 8 },
-    { "id": "cat-prod-mecatronicos", "name": "Sistemas mecatrónicos", "slug": "sistemas-mecatronicos", "parentId": null, "order": 9 },
-    { "id": "cat-prod-accesorios", "name": "Accesorios y componentes", "slug": "accesorios-y-componentes", "parentId": null, "order": 10 }
+    {
+      "id": "cat-prod-tableros",
+      "name": "Tableros eléctricos",
+      "slug": "tableros-electricos",
+      "parentId": null,
+      "order": 1
+    },
+    {
+      "id": "cat-prod-arrancadores",
+      "name": "Arrancadores de motores",
+      "slug": "arrancadores-de-motores",
+      "parentId": null,
+      "order": 2
+    },
+    {
+      "id": "cat-prod-control-inteligente",
+      "name": "Sistemas de control inteligente",
+      "slug": "sistemas-de-control-inteligente",
+      "parentId": null,
+      "order": 3
+    },
+    {
+      "id": "cat-prod-controladores",
+      "name": "Controladores industriales",
+      "slug": "controladores-industriales",
+      "parentId": null,
+      "order": 4
+    },
+    {
+      "id": "cat-prod-modulos-electronicos",
+      "name": "Módulos electrónicos",
+      "slug": "modulos-electronicos",
+      "parentId": null,
+      "order": 5
+    },
+    {
+      "id": "cat-prod-instrumentacion",
+      "name": "Instrumentación",
+      "slug": "instrumentacion",
+      "parentId": null,
+      "order": 6
+    },
+    {
+      "id": "cat-prod-automatizacion",
+      "name": "Sistemas de automatización",
+      "slug": "sistemas-de-automatizacion",
+      "parentId": null,
+      "order": 7
+    },
+    {
+      "id": "cat-prod-maquinaria",
+      "name": "Maquinaria industrial",
+      "slug": "maquinaria-industrial",
+      "parentId": null,
+      "order": 8
+    },
+    {
+      "id": "cat-prod-mecatronicos",
+      "name": "Sistemas mecatrónicos",
+      "slug": "sistemas-mecatronicos",
+      "parentId": null,
+      "order": 9
+    },
+    {
+      "id": "cat-prod-accesorios",
+      "name": "Accesorios y componentes",
+      "slug": "accesorios-y-componentes",
+      "parentId": null,
+      "order": 10
+    }
   ],
   "catalogFamilies": [],
   "catalog": [
@@ -446,53 +1045,61 @@
   ],
   "gallery": [
     {
-      "id": "gal-1",
-      "title": "Celda robótica integrada en planta",
-      "category": "Planta y ensamble",
-      "caption": "Vista general de estación robotizada con cerramiento de seguridad y consola de operación.",
+      "id": "gal-tablero-inteligente",
+      "title": "Tablero inteligente GMT",
+      "category": "Control industrial",
+      "caption": "Una aplicación web para consultar desde el celular el estado del motor de la máquina.",
       "year": "2026",
-      "imageUrl": "/src/assets/images/hero_industrial_automation_1798185440784.jpg"
+      "imageUrl": "/media/projects/tablero-inteligente/inteligente.png"
     },
     {
-      "id": "gal-2",
-      "title": "Estación de inspección y ensamble",
-      "category": "Planta y ensamble",
-      "caption": "Subsistema de visión artificial con iluminación dirigida y panel HMI integrado.",
+      "id": "gal-arranque-directo",
+      "title": "Tablero de arranque directo",
+      "category": "Control industrial",
+      "caption": "Mandos de marcha y paro y protección contra sobrecarga para el motor de la máquina.",
       "year": "2026",
-      "imageUrl": "/src/assets/images/project_custom_machinery_1798185439183.jpg"
+      "imageUrl": "/media/projects/arranque-directo/directo.jpg"
     },
     {
-      "id": "gal-3",
-      "title": "Mecanizado CNC multieje",
-      "category": "Manufactura",
-      "caption": "Fresado de precisión en bloque de aluminio para carcasa y fijación industrial.",
-      "year": "2025",
-      "imageUrl": "/src/assets/images/project_cnc_machining_1798185439216.jpg"
+      "id": "gal-router-cnc",
+      "title": "Router CNC de tres ejes",
+      "category": "Mecatrónica",
+      "caption": "Diseño de la máquina e integración de la electrónica y la interfaz de control.",
+      "year": "Sin fecha publicada",
+      "imageUrl": "/media/projects/router-cnc/router-960.jpg"
     },
     {
-      "id": "gal-4",
-      "title": "Tablero de control y servoaccionamientos",
-      "category": "Control eléctrico",
-      "caption": "Distribución eléctrica limpia, canalización ordenada y etiquetado integral en gabinete.",
-      "year": "2026",
-      "imageUrl": "/src/assets/images/project_plc_retrofit_1798185439691.jpg"
+      "id": "gal-maquina-labiales",
+      "title": "Máquina de labiales",
+      "category": "Maquinaria a medida",
+      "caption": "Integración de la mesa de trabajo, los cabezales y el sistema de control.",
+      "year": "Sin fecha publicada",
+      "imageUrl": "/media/projects/maquina-labiales/labiales.jpg"
     },
     {
-      "id": "gal-5",
-      "title": "Transportador modular de aluminio",
-      "category": "Manufactura",
-      "caption": "Banda de ensamble con guías ajustables en acero inoxidable y sensado óptico lateral.",
-      "year": "2025",
-      "imageUrl": "/src/assets/images/catalog_conveyor_system_1798185440157.jpg"
+      "id": "gal-escuadradora-cnc",
+      "title": "Escuadradora CNC",
+      "category": "Automatización y retrofit",
+      "caption": "Modernización del gabinete y del control eléctrico de la máquina.",
+      "year": "Sin fecha publicada",
+      "imageUrl": "/media/projects/escuadradora-cnc/escuadradora.png"
     },
     {
-      "id": "gal-6",
-      "title": "Modelado CAD y validación de prototipo",
-      "category": "Diseño CAD",
-      "caption": "Correlación entre plano tridimensional de ingeniería y pieza real maquinada.",
-      "year": "2026",
-      "imageUrl": "/src/assets/images/gallery_engineering_cad_1798185440562.jpg"
+      "id": "gal-cubierta-dos-aguas",
+      "title": "Cubierta a dos aguas",
+      "category": "Cálculo estructural",
+      "caption": "Modelo tridimensional y análisis de una cubierta metálica bajo las cargas del proyecto.",
+      "year": "Sin fecha publicada",
+      "imageUrl": "/media/projects/cubierta-dos-aguas/tejado.png"
+    },
+    {
+      "id": "gal-rectificadora-cilindrica",
+      "title": "Rectificadora cilíndrica",
+      "category": "Diseño mecánico",
+      "caption": "Diseño mecánico de una rectificadora industrial y su unidad hidráulica.",
+      "year": "Sin fecha publicada",
+      "imageUrl": "/media/projects/rectificadora-cilindrica/rectificadora.png"
     }
   ],
-  "updatedAt": "2026-12-25T00:00:00.000Z"
+  "updatedAt": "2026-12-26T08:50:00.000Z"
 }

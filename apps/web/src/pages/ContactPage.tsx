@@ -47,12 +47,12 @@ export default function ContactPage() {
 
             <div className="rounded-lg border border-[#1E3249] bg-[#0D1B2A] p-6">
               <Phone className="h-5 w-5 text-[#38BDF8]" aria-hidden="true" />
-              <p className="mt-4 text-xs font-medium text-[#94A3B8]">Teléfono</p>
+              <p className="mt-4 text-xs font-medium text-[#94A3B8]">WhatsApp</p>
               <a
-                href={`tel:${company.phone.replace(/[^+\d]/g, '')}`}
+                href={`https://wa.me/${company.whatsapp.replace(/\D/g, '')}`}
                 className="mt-1 block text-sm font-medium text-[#F1F5F9] transition-colors hover:text-[#38BDF8]"
               >
-                {company.phone}
+                {company.whatsapp}
               </a>
             </div>
 

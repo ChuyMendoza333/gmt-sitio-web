@@ -81,8 +81,8 @@ export function HeroSection({
           <div className="relative overflow-hidden">
             <ResilientImage
               src={IMG_HERO}
-              alt="Celda robótica y estación automatizada desarrollada por General de Maquinaria Tecnoindustrial"
-              fallbackTitle="Celda de automatización industrial"
+              alt="Render del router CNC de tres ejes diseñado por GMT"
+              fallbackTitle="Router CNC de tres ejes"
               loading="eager"
               className="animate-slow-zoom aspect-[16/9] w-full object-cover"
             />
@@ -106,7 +106,7 @@ export function HeroSection({
               {String(projectCount).padStart(2, '0')}
             </p>
             <p className="mt-1 text-sm font-medium text-[#F1F5F9]">Proyectos documentados</p>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">Integración en planta</p>
+            <p className="mt-0.5 text-xs text-[#94A3B8]">Diseño e integración</p>
           </div>
           <div>
             <p className="font-['IBM_Plex_Mono'] text-2xl font-medium text-[#38BDF8] tabular-nums">
@@ -120,7 +120,7 @@ export function HeroSection({
               FAT / SAT
             </p>
             <p className="mt-1 text-sm font-medium text-[#F1F5F9]">Validación técnica</p>
-            <p className="mt-0.5 text-xs text-[#94A3B8]">Pruebas previas y en sitio</p>
+            <p className="mt-0.5 text-xs text-[#94A3B8]">Pruebas según el proyecto</p>
           </div>
         </Reveal>
       </div>
